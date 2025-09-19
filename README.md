@@ -7,7 +7,7 @@
 * Установите Python (Используется Python версии 3.13.2).
 * Клонируйте репозиторий c GitHub.
     ```py
-    git clone https://github.com/Stella0910/dvmn_api_03
+    git clone https://github.com/Stella0910/dvmn_api_03_bitly
     ```
 * Создайте виртуальное окружение.
 * Установите зависимости:
